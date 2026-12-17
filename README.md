@@ -173,5 +173,5 @@ The MIT License (MIT). Please see [License File](LICENSE.md) for more informatio
 Need assistance? Contact the LetsBot support team:
 
 - Email: sales@letsbot.net
-- Phone/WhatsApp: +966559408401
+- Phone/WhatsApp: +20 122 134 9606 ([WhatsApp](https://wa.me/201221349606))
 - Documentation: [https://docs.letsbot.net](https://docs.letsbot.net)
